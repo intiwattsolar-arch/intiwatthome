@@ -61,7 +61,7 @@ const Hero = () => (
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 0.8 }}
-        className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-primary-foreground/75"
+        className="mt-10 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-primary-foreground/75"
       >
         {navLinks.map((l) =>
           l.external ? (
